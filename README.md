@@ -2,6 +2,8 @@
 
 Fan-made fare and *sukli* (change) calculator for the game **Diesel N Steel**. Not affiliated with Diesel N Steel.
 
+**Live Calculator:** `https://<your-username>.github.io/<repo-name>/`
+
 - `index.html` is the web app — a single self-contained file with no dependencies or build step.
 - `Malolos_Fare_Table.xlsx` is the Excel version of the fare matrix and Fare Finder.
 
